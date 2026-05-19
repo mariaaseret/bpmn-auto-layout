@@ -1,8 +1,9 @@
 {
-  "name": "yet-another-bpmn-auto-layout",
+  "name": "bpmn-auto-layout",
   "version": "2.0.0",
-  "description": "YABAL - Yet Another BPMN Auto Layout. Layout BPMN diagrams and generate missing DI information",
+  "description": "Custom fork of YABAL - Yet Another BPMN Auto Layout. Layout BPMN diagrams and generate missing DI information.",
   "type": "module",
+  "homepage": "https://mariaaseret.github.io/bpmn-auto-layout",
   "exports": {
     ".": {
       "import": "./dist/index.js",
@@ -22,25 +23,27 @@
     "build": "rollup -c",
     "build:example": "npm run build -w example",
     "prepare": "run-s build",
-    "start": "npm run start -w example"
+    "start": "npm run start -w example",
+    "deploy": "npm run build && npm run build:example && gh-pages -d example/dist"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/IvanTulaev/yet-another-bpmn-auto-layout.git"
+    "url": "git+https://github.com/mariaaseret/bpmn-auto-layout.git"
   },
   "keywords": [
     "bpmn",
-    "layout"
+    "layout",
+    "bpmn-auto-layout",
+    "process-modeling"
   ],
   "author": {
-    "name": "IvanTulaev & bpmn.io contributors",
-    "url": "https://github.com/IvanTulaev"
+    "name": "IvanTulaev & bpmn.io contributors, fork maintained by Maria Santos",
+    "url": "https://github.com/mariaaseret"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/IvanTulaev/yet-another-bpmn-auto-layout/issues"
+    "url": "https://github.com/mariaaseret/bpmn-auto-layout/issues"
   },
-  "homepage": "https://github.com/IvanTulaev",
   "dependencies": {
     "bpmn-moddle": "^10.0.0",
     "graph-by-ivan-tulaev": "^1.0.0-alpha.22",
@@ -54,6 +57,7 @@
     "cross-env": "^7.0.3",
     "eslint": "^9.27.0",
     "eslint-plugin-bpmn-io": "^2.2.0",
+    "gh-pages": "^6.2.0",
     "lodash": "^4.18.1",
     "mocha": "^12.0.0-beta-10",
     "npm-run-all": "^4.1.5",
