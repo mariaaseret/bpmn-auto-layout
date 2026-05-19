@@ -1,0 +1,24 @@
+{
+  "name": "example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "cross-env NODE_ENV=production webpack",
+    "start": "cross-env NODE_ENV=development webpack serve --open"
+  },
+  "devDependencies": {
+    "babel-loader": "^10.0.0",
+    "bpmn-js": "^18.12.0",
+    "bpmn-js-color-picker": "^0.7.2",
+    "css-loader": "^7.1.2",
+    "downloadjs": "^1.4.7",
+    "file-drops-safary-compatible": "^0.6.1",
+    "file-open": "^0.1.1",
+    "html-webpack-plugin": "^5.6.3",
+    "mini-css-extract-plugin": "^2.9.2",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.1"
+  }
+}
